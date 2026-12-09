@@ -1,0 +1,16 @@
+CREATE DATABASE IF NOT EXISTS evaluacion_penka
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE evaluacion_penka;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(120) NOT NULL,
+  apellidos VARCHAR(160) NOT NULL,
+  email VARCHAR(190) NOT NULL UNIQUE,
+  clave VARCHAR(255) NOT NULL,
+  estado TINYINT NOT NULL DEFAULT 1,
+  codigo_recuperacion VARCHAR(5) NULL,
+  recuperacion_expira DATETIME NULL,
+  recuperacion_verificada TINYINT NOT NULL DEFAULT 0,
+  creado_en TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;

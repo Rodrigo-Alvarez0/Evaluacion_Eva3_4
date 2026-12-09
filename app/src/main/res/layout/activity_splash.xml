@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/recovery" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="32dp" android:background="@color/brand_background">
+    <ImageView android:layout_width="match_parent" android:layout_height="240dp" android:src="@drawable/apartment_brand" android:scaleType="fitCenter" android:contentDescription="APARTMENT" android:layout_marginBottom="16dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gestión de accesos" android:textSize="18sp" android:textColor="@color/brand_graphite" android:gravity="center" />
+    <ProgressBar android:layout_width="32dp" android:layout_height="32dp" android:layout_marginTop="24dp" android:indeterminateTint="@color/brand_primary" />
+</LinearLayout>

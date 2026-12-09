@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="10dp">
+    <TextView android:id="@+id/txt_sensor_codigo" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/brand_text" android:textSize="16sp" android:textStyle="bold" />
+    <TextView android:id="@+id/txt_sensor_detalle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/brand_muted" android:textSize="14sp" />
+    <LinearLayout android:id="@+id/fila_acciones_sensor" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btn_activar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="4dp" android:layout_weight="1" app:backgroundTint="@color/brand_success" android:text="Activar" android:textAllCaps="false" android:textColor="@color/white" android:textSize="12sp" android:minHeight="48dp" app:cornerRadius="12dp" />
+            <Button android:id="@+id/btn_desactivar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="4dp" android:layout_weight="1" app:backgroundTint="@color/brand_graphite" android:text="Desactivar" android:textAllCaps="false" android:textColor="@color/white" android:textSize="12sp" android:minHeight="48dp" app:cornerRadius="12dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btn_perdido" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="4dp" android:layout_weight="1" app:backgroundTint="@color/brand_warning" android:text="Perdido" android:textAllCaps="false" android:textColor="@color/white" android:textSize="12sp" android:minHeight="48dp" app:cornerRadius="12dp" />
+            <Button android:id="@+id/btn_bloquear" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" app:backgroundTint="@color/brand_error" android:text="Bloquear" android:textAllCaps="false" android:textColor="@color/white" android:textSize="12sp" android:minHeight="48dp" app:cornerRadius="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

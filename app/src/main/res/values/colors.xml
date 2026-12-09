@@ -1,0 +1,16 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_olive">#A1A417</color>
+    <color name="brand_graphite">#4D4D4D</color>
+    <color name="brand_primary">#62670D</color>
+    <color name="brand_background">#FCFCFC</color>
+    <color name="brand_soft">#F1F2E9</color>
+    <color name="brand_text">#292B27</color>
+    <color name="brand_muted">#60645A</color>
+    <color name="brand_border">#D8DBCD</color>
+    <color name="brand_error">#B3261E</color>
+    <color name="brand_success">#246B36</color>
+    <color name="brand_warning">#795700</color>
+    <color name="brand_surface">#FFFFFF</color>
+</resources>

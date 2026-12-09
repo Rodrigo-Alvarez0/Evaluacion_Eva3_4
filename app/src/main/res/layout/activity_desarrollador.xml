@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/brand_background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <ImageView android:layout_width="match_parent" android:layout_height="100dp" android:src="@drawable/apartment_brand" android:scaleType="fitCenter" android:contentDescription="APARTMENT" android:layout_marginBottom="16dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Desarrollador" android:textSize="28sp" android:textColor="@color/brand_text" android:layout_marginBottom="8dp" android:id="@+id/textView5" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:contentDescription="Retrato del desarrollador"
+                android:scaleType="fitCenter"
+                android:src="@drawable/usuario" />
+
+            <TextView
+                android:id="@+id/textView6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Rodrigo Maximiliano Alvarez Montero"
+                android:textColor="@color/brand_text"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ANALISTA PROGRAMADOR P13-C1" android:textSize="15sp" android:textColor="@color/brand_text" android:layout_marginTop="12dp" android:id="@+id/textView9" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="FRONT END | BACKEN | QA | PM" android:textSize="15sp" android:textColor="@color/brand_text" android:layout_marginTop="12dp" android:id="@+id/textView7" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="INACAP" android:textSize="15sp" android:textColor="@color/brand_text" android:layout_marginTop="12dp" android:id="@+id/textView8" />
+
+            <TextView
+                android:id="@+id/textView10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="rodrigo.alvarez72@inacapmail.cl"
+                android:textColor="@color/brand_text"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/textView12"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Linkedin: Rodrigo Alvarez Montero"
+                android:textColor="@color/brand_text"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/textView13"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="GitHub: Rodrigo_Alvarez0"
+                android:textColor="@color/brand_text"
+                android:textSize="15sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/txt_evento_titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/brand_text"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        tools:text="Acceso válido · 12/05/2026 14:30" />
+
+    <TextView
+        android:id="@+id/txt_evento_detalle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="@color/brand_muted"
+        android:textSize="13sp"
+        tools:text="Marcelo Araya · SENSOR_01 · RFID válido" />
+</LinearLayout>
